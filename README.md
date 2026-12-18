@@ -39,7 +39,10 @@ Download these files and place them in a subfolder to the program to run all ana
 We are currently trying to reach out to Cortical Labs to gain all replays.bin files from all cell and control groups, as well as Reinforcement learning algorithms.
 
 The Analysis_of_serves_and_simulation.ipynb and Visualisation_of_serves.ipynb are dependent on all replays.bin and events.txt being present in the
-subfolder as well as in_vitro_cells_sentience_main_df.csv being present in the same folder. While the PlottingOfRawServes.ipynb only relies on the in_vitro_cells_sentience_main_df.csv. 
+subfolder as well as in_vitro_cells_sentience_main_df.csv being present in the same folder. To plot the RL - algorithms average rally length, you should 
+further access the Output_Files folder from the osf of the 2025 paper "Biological Neurons Compete with Deep Reinforcement Learning in Sample Efficiency in a Simulated Gameworld "  https://osf.io/cnpzf/overview?view_only=a33b7083f78e4c55a20b6c021a695a4a. The folder should be downloaded and placed in the same directory as the code. 
+
+PlottingOfRawServes.ipynb only relies on the in_vitro_cells_sentience_main_df.csv being in the same folder.
 
 The paper and project is currently in its first revised version, and we apologize for the current mess of the code.
 If anything is missing, done wrong, or not comprehensible, please contact us at 
