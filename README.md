@@ -27,9 +27,8 @@ neuronal adaptation.
 
 To reproduce our findings please download all three code scripts in the scc folder. 
 
-Furthermore you can access the in_vitro_cells_sentience_main_df.csv from this github in the data folder.
-This csv is from the original papers osf site (https://osf.io/5u6qv/overview), and is 
-the only file we have chosen to reanalyse from this depository. 
+Furthermore you can access the in_vitro_cells_sentience_main_df.csv from  from the original papers osf site (https://osf.io/5u6qv/overview), and is 
+the only file we have chosen to reanalyse from this depository. This file should be placed in the same directory as the programs running!
 
 The raw gameplay files were not published by the original authors in their osf, but 
 we gained access to 10 files, from 2023 Telluride Neuromorphic Cognition Engineering Workshop. 
